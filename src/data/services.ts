@@ -67,7 +67,7 @@ export const whyParc = [
 {
   title: 'Multidisciplinary Team',
   description:
-  'Audiology, speech-language therapy, occupational therapy, sensory integration and special education work together to address different aspects of development.',
+  'Audiology, speech-language therapy, occupational therapy, sensory integration, developmental therapy and special education work together to address different aspects of development.',
   icon: 'users' as const
 },
 {
@@ -110,7 +110,8 @@ export const disciplines = [
 { title: 'Speech & Language', subtitle: 'Communication', icon: 'speech' as const },
 { title: 'Occupational Therapy', subtitle: 'Function & Participation', icon: 'hand' as const },
 { title: 'Sensory Integration', subtitle: 'Sensory Processing & Regulation', icon: 'waves' as const },
-{ title: 'Special Education', subtitle: 'Learning & Academic Development', icon: 'book' as const }];
+{ title: 'Special Education', subtitle: 'Learning & Academic Development', icon: 'book' as const },
+{ title: 'Developmental Therapy', subtitle: 'Development & Functional Goals', icon: 'baby' as const }];
 
 
 export const assessmentAreas = [

@@ -24,7 +24,7 @@ export function Footer() {
           <div className="lg:col-span-4">
             <LogoMark height={92} />
             <p className="mt-5 font-display text-lg font-bold text-white">{site.fullName}</p>
-            <p className="mt-2 max-w-xs text-sm leading-relaxed text-accent-500">{site.tagline}</p>
+            <p className="mt-2 max-w-xs text-sm leading-relaxed text-accent-300">{site.tagline}</p>
             <ButtonLink
               to="/contact"
               variant="accent"
@@ -44,7 +44,7 @@ export function Footer() {
               <li key={item.label}>
                   <Link
                   to={item.to}
-                  className="text-brand-100/80 transition-colors duration-150 hover:text-accent-500">
+                  className="text-brand-100/80 transition-colors duration-150 hover:text-accent-300">
                   
                     {item.label}
                   </Link>
@@ -62,7 +62,7 @@ export function Footer() {
               <li key={item.to}>
                   <Link
                   to={item.to}
-                  className="text-brand-100/80 transition-colors duration-150 hover:text-accent-500">
+                  className="text-brand-100/80 transition-colors duration-150 hover:text-accent-300">
                   
                     {item.label === 'Hearing Aids & Cochlear Implant Rehabilitation' ?
                   'Hearing Rehabilitation' :
@@ -79,7 +79,7 @@ export function Footer() {
             </h2>
             <ul className="mt-4 space-y-3.5 text-sm">
               <li className="flex gap-3">
-                <MapPinIcon className="mt-0.5 h-4 w-4 shrink-0 text-accent-500" strokeWidth={2} />
+                <MapPinIcon className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" strokeWidth={2} />
                 <span className="text-brand-100/80">
                   {site.addressLines.map((line) =>
                   <span key={line} className="block">
@@ -89,10 +89,10 @@ export function Footer() {
                 </span>
               </li>
               <li className="flex gap-3">
-                <PhoneIcon className="mt-0.5 h-4 w-4 shrink-0 text-accent-500" strokeWidth={2} />
+                <PhoneIcon className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" strokeWidth={2} />
                 <a
                   href={site.phoneHref}
-                  className="text-brand-100/80 transition-colors duration-150 hover:text-accent-500">
+                  className="text-brand-100/80 transition-colors duration-150 hover:text-accent-300">
                   
                   {site.phoneDisplay}
                 </a>
@@ -103,16 +103,16 @@ export function Footer() {
                   href={whatsappLink()}
                   target="_blank"
                   rel="noreferrer noopener"
-                  className="text-brand-100/80 transition-colors duration-150 hover:text-accent-500">
+                  className="text-brand-100/80 transition-colors duration-150 hover:text-accent-300">
                   
                   WhatsApp PARC
                 </a>
               </li>
               <li className="flex gap-3">
-                <MailIcon className="mt-0.5 h-4 w-4 shrink-0 text-accent-500" strokeWidth={2} />
+                <MailIcon className="mt-0.5 h-4 w-4 shrink-0 text-accent-300" strokeWidth={2} />
                 <a
                   href={site.emailHref}
-                  className="break-all text-brand-100/80 transition-colors duration-150 hover:text-accent-500">
+                  className="break-all text-brand-100/80 transition-colors duration-150 hover:text-accent-300">
                   
                   {site.emailDisplay}
                 </a>
@@ -127,10 +127,10 @@ export function Footer() {
         <div className="mt-14 flex flex-col gap-4 border-t border-white/15 pt-6 text-xs text-brand-100/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 PARC – Pediatric Audiological Rehabilitation Center. All Rights Reserved.</p>
           <div className="flex gap-6">
-            <Link to="/privacy-policy" className="transition-colors duration-150 hover:text-accent-500">
+            <Link to="/privacy-policy" className="transition-colors duration-150 hover:text-accent-300">
               Privacy Policy
             </Link>
-            <Link to="/terms" className="transition-colors duration-150 hover:text-accent-500">
+            <Link to="/terms" className="transition-colors duration-150 hover:text-accent-300">
               Terms &amp; Conditions
             </Link>
           </div>

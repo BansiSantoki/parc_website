@@ -102,7 +102,7 @@ export function Blog() {
             
             <div className="flex flex-1 flex-col justify-center p-7 sm:p-10">
               <div className="flex flex-wrap items-center gap-3">
-                <span className="rounded-full bg-accent-500 px-3 py-1 text-xs font-bold uppercase tracking-wide text-brand-700">
+                <span className="rounded-full bg-accent-500 px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">
                   Featured
                 </span>
                 <span className="text-xs font-semibold text-brand-500">{featured.category}</span>

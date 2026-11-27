@@ -51,7 +51,7 @@ export function Navbar() {
       </a>
 
       <div className="mx-auto flex w-full max-w-content items-center justify-between gap-4 px-5 py-3 sm:px-8 lg:px-10">
-        <LogoLink height={76} />
+        <LogoLink height={90} />
 
         <nav aria-label="Main navigation" className="hidden items-center gap-1 xl:flex">
           {primaryNav.slice(0, 2).map((item) =>
@@ -145,7 +145,7 @@ export function Navbar() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -8 }}
           transition={{ duration: 0.22, ease: EASE }}
-          className="fixed inset-x-0 top-[68px] z-40 max-h-[calc(100vh-68px)] overflow-y-auto border-t border-brand-100 bg-white px-5 pb-10 pt-4 shadow-lift xl:hidden">
+          className="fixed inset-x-0 top-[81px] z-40 max-h-[calc(100vh-81px)] overflow-y-auto border-t border-brand-100 bg-white px-5 pb-10 pt-4 shadow-lift xl:hidden">
           
             <nav aria-label="Mobile navigation">
               <ul className="space-y-1">

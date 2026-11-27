@@ -101,6 +101,16 @@ export function ProcessTimeline() {
           )}
         </ol>
       </div>
+
+      <figure className="mt-12 overflow-hidden rounded-panel border border-brand-100 bg-white shadow-ring">
+        <img
+          src="/six-step-therapy-process.png"
+          alt="PARC's six therapy steps: Assess, Understand, Plan, Intervene, Monitor, and Support"
+          className="block h-auto w-full"
+          loading="lazy"
+          decoding="async"
+        />
+      </figure>
     </Section>);
 
 }

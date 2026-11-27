@@ -152,7 +152,7 @@ function HeroVisual() {
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <div className="rounded-2xl bg-brand-700 p-4 text-white shadow-soft">
               <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-brand-100/80">Care model</p>
-              <p className="mt-3 font-display text-4xl font-extrabold leading-none">5</p>
+              <p className="mt-3 font-display text-4xl font-extrabold leading-none">6</p>
               <p className="mt-2 text-sm leading-relaxed text-brand-100/90">Disciplines. One coordinated plan.</p>
             </div>
 
@@ -230,7 +230,7 @@ function HeroVisual() {
         transition={{ duration: 7, repeat: Infinity, ease: 'linear' }}
         className="absolute -bottom-5 right-2 hidden rounded-2xl border border-brand-100 bg-white/95 px-5 py-4 shadow-lift backdrop-blur sm:block">
         
-        <p className="font-display text-2xl font-extrabold text-brand-700">5</p>
+        <p className="font-display text-2xl font-extrabold text-brand-700">6</p>
         <p className="text-xs font-semibold text-brand-800/70">
           Disciplines. One
           <br /> connected plan.

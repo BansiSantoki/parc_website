@@ -7,7 +7,7 @@ import { disciplines } from '../../data/services';
 
 const EASE = [0.23, 1, 0.32, 1] as const;
 
-export function MultidisciplinaryModel() {
+export function MultidisciplinaryModel({ showTeamImage = false }: {showTeamImage?: boolean;}) {
   return (
     <Section tone="deep">
       <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
@@ -39,7 +39,7 @@ export function MultidisciplinaryModel() {
               <li key={item.title} className="relative">
                   <Reveal delay={Math.min(index * 0.07, 0.35)}>
                     <div className="flex items-center gap-4 rounded-card border border-white/15 bg-brand-800/50 p-4 transition-[transform,background-color] duration-200 ease-premium hover:-translate-y-0.5 hover:bg-brand-800/80">
-                      <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-accent-500 text-brand-700">
+                      <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-accent-100 text-accent-700">
                         <ServiceIcon name={item.icon} className="h-5 w-5" strokeWidth={2} />
                       </span>
                       <div>
@@ -66,7 +66,7 @@ export function MultidisciplinaryModel() {
             </ul>
 
             <Reveal delay={0.28}>
-              <div className="mt-6 rounded-card bg-accent-500 p-6 text-center">
+              <div className="mt-6 rounded-card bg-accent-100 p-6 text-center">
                 <p className="font-display text-lg font-extrabold uppercase leading-snug tracking-wide text-brand-700 sm:text-xl">
                   A more connected view of the child.
                 </p>
@@ -75,6 +75,18 @@ export function MultidisciplinaryModel() {
           </div>
         </div>
       </div>
+
+      {showTeamImage ?
+      <figure className="mt-12 overflow-hidden rounded-panel border border-white/20 bg-white shadow-lift">
+        <img
+          src="/team-coordinated-care.png"
+          alt="One child, one team, and one coordinated approach, with an audiologist, speech therapist, and occupational therapist working together"
+          className="block h-auto w-full"
+          loading="lazy"
+          decoding="async"
+        />
+      </figure> :
+      null}
     </Section>);
 
 }

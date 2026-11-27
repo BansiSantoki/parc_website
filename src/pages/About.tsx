@@ -26,13 +26,12 @@ export function About() {
               PARC is a multidisciplinary pediatric rehabilitation centre in Nashik created around one
               simple idea:
             </p>
-            <p className="font-display text-xl font-bold text-accent-500">
+            <p className="font-display text-xl font-bold text-accent-300">
               Children do not develop in separate departments. Their development is interconnected.
             </p>
           </>
         }
         image={images.about}
-        imageAlt="A bright, welcoming multidisciplinary pediatric therapy space with organised learning materials"
         actions={
         <ButtonLink
           to="/contact"
@@ -87,7 +86,7 @@ export function About() {
         <div className="grid gap-6 lg:grid-cols-2">
           <Reveal>
             <article className="flex h-full flex-col rounded-panel bg-brand-700 p-8 text-white sm:p-10">
-              <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-accent-500 text-brand-700">
+              <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-accent-100 text-accent-700">
                 <CompassIcon className="h-6 w-6" strokeWidth={1.75} />
               </span>
               <h2 className="mt-6 font-display text-2xl font-extrabold sm:text-3xl">Our Vision</h2>

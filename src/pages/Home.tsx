@@ -23,7 +23,7 @@ export function Home() {
       <ProcessTimeline />
       <WhyParc />
       <ServicesGrid />
-      <MultidisciplinaryModel />
+      <MultidisciplinaryModel showTeamImage />
       <AssessmentSection />
       <ParentQuestions />
       <LeadCTA />

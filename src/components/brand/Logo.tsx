@@ -15,14 +15,14 @@ type LogoProps = {
  */
 export function LogoMark({ height = 48, className = '' }: {height?: number;className?: string;}) {
   const maxHeight = Math.max(36, height);
-  const maxWidth = Math.max(120, maxHeight * 1.85);
+  const maxWidth = Math.max(84, maxHeight * (1280 / 853));
 
   return (
     <span
       className={`inline-flex shrink-0 items-center justify-center ${className}`}
       style={{
-        height: `clamp(42px, 7.5vw, ${maxHeight}px)`,
-        width: `clamp(116px, 15vw, ${maxWidth}px)`
+        height: `clamp(56px, 7.5vw, ${maxHeight}px)`,
+        width: `clamp(84px, 11.25vw, ${maxWidth}px)`
       }}>
       
       <img

@@ -28,7 +28,7 @@ export function ChildDevelopmentAssessment() {
         intro={
         <>
             <p>Parents often ask:</p>
-            <p className="font-display text-xl font-bold text-accent-500">
+            <p className="font-display text-xl font-bold text-accent-300">
               &ldquo;Is my child&apos;s development on track?&rdquo;
             </p>
             <p>Instead of guessing, start with an appropriate assessment.</p>

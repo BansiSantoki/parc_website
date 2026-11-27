@@ -63,7 +63,7 @@ export function SectionHeading({
       
       {eyebrow ?
       <p
-        className={`mb-3 text-sm font-semibold ${invert ? 'text-accent-500' : 'text-brand-500'}`}>
+        className={`mb-3 text-sm font-semibold ${invert ? 'text-accent-300' : 'text-brand-500'}`}>
         
           {eyebrow}
         </p> :

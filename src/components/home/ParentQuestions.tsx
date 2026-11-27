@@ -14,8 +14,17 @@ export function ParentQuestions() {
         title="You Know Your Child Best. We Help You Understand What Comes Next."
         align="center" />
       
+      <figure className="mx-auto mt-10 max-w-5xl overflow-hidden rounded-panel border border-brand-100 bg-brand-50 shadow-ring">
+        <img
+          src="/parent-child-questions.png"
+          alt="Parents and child thinking together about questions related to their child's development"
+          className="block h-auto w-full"
+          loading="lazy"
+          decoding="async"
+        />
+      </figure>
 
-      <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {parentQuestions.map((question, index) =>
         <Reveal as="li" key={question} delay={Math.min(index * 0.04, 0.28)}>
             <button

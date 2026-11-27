@@ -13,7 +13,7 @@ type PageHeroProps = {
   actions?: React.ReactNode;
 };
 
-export function PageHero({ eyebrow, title, intro, image, imageAlt, actions }: PageHeroProps) {
+export function PageHero({ eyebrow, title, intro, image, actions }: PageHeroProps) {
   return (
     <section className="relative overflow-hidden bg-brand-700 pb-16 pt-10 text-white sm:pb-20 sm:pt-14">
       <div
@@ -23,7 +23,7 @@ export function PageHero({ eyebrow, title, intro, image, imageAlt, actions }: Pa
       
       <div className="relative mx-auto w-full max-w-content px-5 sm:px-8 lg:px-10">
         <nav aria-label="Breadcrumb" className="mb-8 flex items-center gap-1.5 text-sm text-brand-100/70">
-          <Link to="/" className="transition-colors duration-150 hover:text-accent-500">
+          <Link to="/" className="transition-colors duration-150 hover:text-accent-300">
             Home
           </Link>
           <ChevronRightIcon className="h-3.5 w-3.5" strokeWidth={2} />
@@ -33,7 +33,7 @@ export function PageHero({ eyebrow, title, intro, image, imageAlt, actions }: Pa
         <div className={`grid items-center gap-10 ${image ? 'lg:grid-cols-12' : ''}`}>
           <div className={image ? 'lg:col-span-7' : 'max-w-3xl'}>
             <Reveal>
-              <p className="mb-4 text-sm font-semibold text-accent-500">{eyebrow}</p>
+              <p className="mb-4 text-sm font-semibold text-accent-300">{eyebrow}</p>
               <h1 className="font-display text-3xl font-extrabold leading-[1.08] sm:text-4xl lg:text-[3.1rem]">
                 {title}
               </h1>
@@ -57,7 +57,7 @@ export function PageHero({ eyebrow, title, intro, image, imageAlt, actions }: Pa
                   <div className="flex items-center justify-between gap-3">
                     <img
                       src={LOGO_URL}
-                      alt={imageAlt ?? 'PARC logo'}
+                      alt="PARC – Pediatric Audiological Rehabilitation Center logo"
                       className="h-14 w-auto object-contain sm:h-16"
                       loading="lazy"
                       decoding="async" />
